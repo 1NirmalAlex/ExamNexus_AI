@@ -3,9 +3,6 @@
   # 🎓 ExamNexus AI 
   ### *Your Modern, Cyberpunk-Themed AI Study Companion*
 
-  <img width="1376" height="768" alt="examnexus" src="https://github.com/user-attachments/assets/3537b85d-4a67-4f1d-a31b-feec734c9c2c" />
-
-
   ![Python](https://img.shields.io/badge/Python-3.9%2B-blue?style=for-the-badge&logo=python)
   ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
   ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white)
@@ -21,8 +18,7 @@
 
 ## 📸 Sneak Peek
 
-*(Hey! Put a screenshot of your beautiful Neon UI here. You can drag and drop an image into GitHub to get the link)*
----
+  <img width="1376" height="768" alt="examnexus" src="https://github.com/user-attachments/assets/3537b85d-4a67-4f1d-a31b-feec734c9c2c" />
 
 ## ✨ Unmatched Study Features
 
