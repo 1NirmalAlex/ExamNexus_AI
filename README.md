@@ -90,15 +90,15 @@ The app will automatically open in your default browser at http://localhost:8501
 
 📂 Project Structure
 
-ExamNexus_AI/
-│
-├── app.py                  # The main Streamlit application & Core Logic
-├── requirements.txt        # Python dependencies
-├── .env                    # Secret API keys (DO NOT UPLOAD TO GITHUB)
-├── .gitignore              # Files ignored by git
-├── README.md               # Project documentation
-│
-└── faiss_index/            # Locally generated Vector Database folder (Auto-created)
+    ExamNexus_AI/
+    │
+    ├── app.py                  # The main Streamlit application & Core Logic
+    ├── requirements.txt        # Python dependencies
+    ├── .env                    # Secret API keys (DO NOT UPLOAD TO GITHUB)
+    ├── .gitignore              # Files ignored by git
+    ├── README.md               # Project documentation
+    │
+    └── faiss_index/            # Locally generated Vector Database folder (Auto-created)
     ├── index.faiss
     └── index.pkl
 
